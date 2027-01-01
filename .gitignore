@@ -1,0 +1,19 @@
+# Python e ambientes locais
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Segredos e arquivos locais
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+# Saídas locais de build
+/build/
+/dist/
+/output.pdf
